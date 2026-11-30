@@ -107,6 +107,9 @@ Website Medicine tab: show roles marked Present first, newest start date first, 
     - Bibliometric analysis and neuroscience research with R programming
     - Research poster and oral presentation
 
+15. **Undergraduate Mentor | UCLA Health Care Extenders Mentor/Mentee Program** _(November 2026 – Present)_
+    - Meets with undergraduates every other week throughout the quarter to discuss research, MCAT preparation, medical school applications, career paths, jobs, internships, and projects aligned with students’ interests.
+
 ---
 
 ## Publication
