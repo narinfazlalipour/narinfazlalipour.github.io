@@ -110,6 +110,10 @@ Website Medicine tab: show roles marked Present first, newest start date first, 
 15. **Undergraduate Mentor | UCLA Health Care Extenders Mentor/Mentee Program** _(November 2026 – Present)_
     - Meets with undergraduates every other week throughout the quarter to discuss research, MCAT preparation, medical school applications, career paths, jobs, internships, and projects aligned with students’ interests.
 
+16. **Physician Shadowing — UCLA Department of Neurology** _(Dec 2026 – Present)_
+    - Tirth K. Patel, MD, PhD, Assistant Professor of Neurology, Mary S. Easton Center for Alzheimer’s Research and Care at UCLA
+    - Observes memory and cognitive evaluations and consultations with patients and their families about Alzheimer’s care.
+
 ---
 
 ## Publication
